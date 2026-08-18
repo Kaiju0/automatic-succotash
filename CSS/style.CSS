@@ -1,0 +1,62 @@
+body{
+    background-color: coral;
+    padding: 5%;
+}
+
+.container{
+    display: flex;
+}
+
+.container2{
+    display: flex;
+    padding: 3em;
+}
+
+.flex1{
+    flex: 1;
+}
+.flex2{
+    flex: 2;
+
+}
+.flex3{
+    flex: 3;
+
+}
+.flex4{
+    flex: 4;
+
+}
+
+.social_icon{
+    max-width: 50px;
+    max-height: auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+}
+
+table{
+    margin: auto;
+    width: 50%;
+}
+
+table, th, td{
+    background-color: aqua;
+    border: 3px solid black;
+    border-collapse: collapse;
+    align-content: center;
+}
+
+th, td{
+    padding: 8px;
+}
+
+
+
+
+
+
+
